@@ -1,0 +1,12 @@
+{
+  "data": "chest_xray",
+  "output": "outputs",
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 20,
+  "patience": 5,
+  "lr": 0.0001,
+  "device": "auto",
+  "selected_epoch": 5,
+  "resolved_device": "mps"
+}

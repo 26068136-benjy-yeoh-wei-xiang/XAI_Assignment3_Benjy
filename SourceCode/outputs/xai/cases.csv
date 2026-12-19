@@ -1,0 +1,5 @@
+outcome,file,true,predicted,p_pneumonia,explained_class
+TP,test/PNEUMONIA/person100_bacteria_475.jpeg,1,1,0.989047110080719,1
+TN,test/NORMAL/IM-0001-0001.jpeg,0,0,0.052756041288375854,0
+FP,test/NORMAL/IM-0011-0001-0002.jpeg,0,1,0.8533744215965271,1
+FN,test/PNEUMONIA/person153_bacteria_726.jpeg,1,0,0.2669621706008911,0

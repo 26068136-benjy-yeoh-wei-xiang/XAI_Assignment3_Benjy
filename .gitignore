@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+SourceCode/chest_xray
+SourceCode/outputs/**/*.pth
+SourceCode/outputs/**/*.joblib
+SourceCode/outputs/*.log
